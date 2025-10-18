@@ -1,9 +1,13 @@
 
 import React from 'react';
-import Home from './pages/Home';
+import VideoContentOptimizer from './components/VideoContentOptimizer';
 
 function App() {
-  return <Home />;
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900">
+      <VideoContentOptimizer />
+    </div>
+  );
 }
 
 export default App;
